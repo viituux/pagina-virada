@@ -28,7 +28,7 @@ const LIVROS = [
     cor: "#2f5a8a",
     cor2: "#122840",
     amazon: "https://www.amazon.com.br/s?k=o+pequeno+principe",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_894998-MLA113307863247_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_894998-MLA113307863247_062026-F.webp",
     ml: "https://meli.la/2LP7XdA"
   },
   {
@@ -40,7 +40,7 @@ const LIVROS = [
     cor: "#5c1f1f",
     cor2: "#240b0b",
     amazon: "https://www.amazon.com.br/s?k=a+revolucao+dos+bichos+orwell",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_854376-MLA112165455934_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_854376-MLA112165455934_062026-F.webp",
     ml: "https://meli.la/2h62HSg"
   },
   {
@@ -52,7 +52,7 @@ const LIVROS = [
     cor: "#4a3b22",
     cor2: "#1e170c",
     amazon: "https://www.amazon.com.br/s?k=torto+arado+itamar+vieira+junior",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_750978-MLA112269854562_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_750978-MLA112269854562_062026-F.webp",
     ml: "https://meli.la/1decXnf"
   },
   {
@@ -64,7 +64,7 @@ const LIVROS = [
     cor: "#1e3b32",
     cor2: "#0d1c17",
     amazon: "https://www.amazon.com.br/s?k=o+problema+dos+3+corpos+cixin+liu",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_980022-MLA113307651589_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_980022-MLA113307651589_062026-F.webp",
     ml: "https://meli.la/2Stnqx5"
   },
   {
@@ -76,7 +76,7 @@ const LIVROS = [
     cor: "#1a2e3a",
     cor2: "#0d171e",
     amazon: "https://www.amazon.com.br/s?k=duna+frank+herbert",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_690575-MLA112164459644_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_881896-MLA113420350747_062026-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=duna+frank+herbert"
   },
   {
@@ -88,7 +88,7 @@ const LIVROS = [
     cor: "#2a1f3a",
     cor2: "#140d1d",
     amazon: "https://www.amazon.com.br/s?k=fundacao+isaac+asimov",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_729762-MLA116009216346_092026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_796074-MLU77444477661_072024-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=fundacao+isaac+asimov"
   },
   {
@@ -100,7 +100,7 @@ const LIVROS = [
     cor: "#4a3b22",
     cor2: "#1e170c",
     amazon: "https://www.amazon.com.br/s?k=o+hobbit+j+r+r+tolkien",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_750978-MLA112269854562_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_719098-MLB119099386951_102026-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=o+hobbit+tolkien"
   },
   {
@@ -112,7 +112,7 @@ const LIVROS = [
     cor: "#2f4a2f",
     cor2: "#122a12",
     amazon: "https://www.amazon.com.br/s?k=a+sociedade+do+anel+tolkien",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_894998-MLA113307863247_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_945844-MLA112164780840_062026-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=a+sociedade+do+anel+tolkien"
   },
   {
@@ -124,7 +124,7 @@ const LIVROS = [
     cor: "#4a1a2a",
     cor2: "#1e0b15",
     amazon: "https://www.amazon.com.br/s?k=cem+anos+de+solidao+gabriel+garcia+marquez",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_854376-MLA112165455934_062026-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_971683-MLA83477602486_042025-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=cem+anos+de+solidao+marquez"
   },
   {
@@ -136,7 +136,7 @@ const LIVROS = [
     cor: "#7a4a2a",
     cor2: "#2e1a0f",
     amazon: "https://www.amazon.com.br/s?k=orgulho+e+preconceito+jane+austen",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_980177-MLB52195098297_102022-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_663915-MLA112165845508_062026-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=orgulho+e+preconceito+jane+austen"
   },
   {
@@ -148,7 +148,7 @@ const LIVROS = [
     cor: "#2a1a1a",
     cor2: "#0d0a0a",
     amazon: "https://www.amazon.com.br/s?k=o+meridiano+de+sangue+cormac+mccarthy",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_980177-MLB52195098297_102022-P.webp",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_803897-MLA112164771636_062026-F.webp",
     ml: "https://www.mercadolivre.com.br/busca?q=o+meridiano+de+sangue+cormac+mccarthy"
   }
 ];
