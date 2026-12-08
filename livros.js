@@ -15,121 +15,10 @@ const ML_AFILIADO = true; // true só depois da aprovação no Mercado Livre
 const INSTAGRAM = "historias_depapel_";  // @historias_depapel_
 
 const PRATELEIRAS = [
-  { id: "dinheiro", nome: "Dinheiro" },
-  { id: "mente", nome: "Mente e hábitos" },
-  { id: "criar", nome: "Criar e vender" },
   { id: "ficcao", nome: "Ficção" }
 ];
 
 const LIVROS = [
-  {
-    id: "psicologia-financeira",
-    titulo: "A Psicologia Financeira",
-    autor: "Morgan Housel",
-    prateleira: "dinheiro",
-    motivo: "Não ensina a investir. Ensina por que a gente faz besteira com dinheiro mesmo sabendo o que é certo.",
-    cor: "#1e3b32",
-    cor2: "#0d1c17",
-    amazon: "https://www.amazon.com.br/s?k=a+psicologia+financeira+morgan+housel",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_690575-MLA112164459644_062026-P.webp",
-    ml: "https://meli.la/2gd6imS"
-  },
-  {
-    id: "do-mil-ao-milhao",
-    titulo: "Do Mil ao Milhão",
-    autor: "Thiago Nigro",
-    prateleira: "dinheiro",
-    motivo: "O caminho em português e sem enrolação: ganhar, guardar e investir. Bom primeiro livro de finanças.",
-    cor: "#2c3a52",
-    cor2: "#131a26",
-    amazon: "https://www.amazon.com.br/s?k=do+mil+ao+milhao+thiago+nigro",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_729762-MLA116009216346_092026-P.webp",
-    ml: "https://meli.la/1XGni8N"
-  },
-  {
-    id: "homem-mais-rico",
-    titulo: "O Homem Mais Rico da Babilônia",
-    autor: "George S. Clason",
-    prateleira: "dinheiro",
-    motivo: "Curto, quase infantil de tão simples, e ainda assim o melhor resumo de como não passar aperto. Dá para ler numa tarde.",
-    cor: "#6b4a24",
-    cor2: "#2b1d0d",
-    amazon: "https://www.amazon.com.br/s?k=o+homem+mais+rico+da+babilonia",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_980167-MLA112269697812_062026-P.webp",
-    ml: "https://meli.la/2GFi7PB"
-  },
-  {
-    id: "habitos-atomicos",
-    titulo: "Hábitos Atômicos",
-    autor: "James Clear",
-    prateleira: "mente",
-    motivo: "Se você só for ler um livro de hábito na vida, leia este. Prático, curto e sem promessa de milagre.",
-    cor: "#3d4f2a",
-    cor2: "#1b2312",
-    amazon: "https://www.amazon.com.br/s?k=habitos+atomicos+james+clear",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_653257-MLU50462500949_062022-P.webp",
-    ml: "https://meli.la/1KNMUX3"
-  },
-  {
-    id: "mindset",
-    titulo: "Mindset",
-    autor: "Carol S. Dweck",
-    prateleira: "mente",
-    motivo: "Explica por que gente que aceita errar aprende mais rápido. Salvou mais gente de travar do que qualquer curso de motivação.",
-    cor: "#5a2f3c",
-    cor2: "#24121a",
-    amazon: "https://www.amazon.com.br/s?k=mindset+carol+dweck",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_796076-MLA112164434634_062026-P.webp",
-    ml: "https://meli.la/2BVThHw"
-  },
-  {
-    id: "poder-do-habito",
-    titulo: "O Poder do Hábito",
-    autor: "Charles Duhigg",
-    prateleira: "mente",
-    motivo: "A parte de histórias é longa, mas o miolo (deixa, rotina, recompensa) muda como você vê os próprios automatismos.",
-    cor: "#3a2f4f",
-    cor2: "#171223",
-    amazon: "https://www.amazon.com.br/s?k=o+poder+do+habito+charles+duhigg",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_938657-MLA113420423213_062026-P.webp",
-    ml: "https://meli.la/1sCETUN"
-  },
-  {
-    id: "roube-como-artista",
-    titulo: "Roube como um Artista",
-    autor: "Austin Kleon",
-    prateleira: "criar",
-    motivo: "Para quem trava achando que precisa ser original. É fino, tem desenho e resolve o bloqueio em uma sentada.",
-    cor: "#a33a24",
-    cor2: "#3f150c",
-    amazon: "https://www.amazon.com.br/s?k=roube+como+um+artista+austin+kleon",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_629947-MLA113308205285_062026-P.webp",
-    ml: "https://meli.la/27s5AVz"
-  },
-  {
-    id: "mostre-seu-trabalho",
-    titulo: "Mostre seu Trabalho",
-    autor: "Austin Kleon",
-    prateleira: "criar",
-    motivo: "O irmão do outro: como publicar o processo sem virar autopromoção chata. Base de tudo que dá certo no Instagram.",
-    cor: "#1f4a5c",
-    cor2: "#0b1f27",
-    amazon: "https://www.amazon.com.br/s?k=mostre+seu+trabalho+austin+kleon",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_905014-MLA113421175411_062026-P.webp",
-    ml: "https://meli.la/1oyVDUd"
-  },
-  {
-    id: "isso-e-marketing",
-    titulo: "Isso é Marketing",
-    autor: "Seth Godin",
-    prateleira: "criar",
-    motivo: "Marketing não é empurrar, é escolher para quem você serve. Muda a conversa antes de você gravar o primeiro vídeo.",
-    cor: "#7a5b1b",
-    cor2: "#2e2208",
-    amazon: "https://www.amazon.com.br/s?k=isso+e+marketing+seth+godin",
-    capa: "https://http2.mlstatic.com/D_NQ_NP_980177-MLB52195098297_102022-P.webp",
-    ml: "https://meli.la/2rPjkrU"
-  },
   {
     id: "pequeno-principe",
     titulo: "O Pequeno Príncipe",
@@ -177,5 +66,89 @@ const LIVROS = [
     amazon: "https://www.amazon.com.br/s?k=o+problema+dos+3+corpos+cixin+liu",
     capa: "https://http2.mlstatic.com/D_NQ_NP_980022-MLA113307651589_062026-P.webp",
     ml: "https://meli.la/2Stnqx5"
+  },
+  {
+    id: "duna",
+    titulo: "Duna",
+    autor: "Frank Herbert",
+    prateleira: "ficcao",
+    motivo: "Clássico de ficção científica sobre poder, água e sobrevivência em um planeta deserto. Base do filme de Denis Villeneuve.",
+    cor: "#1a2e3a",
+    cor2: "#0d171e",
+    amazon: "https://www.amazon.com.br/s?k=duna+frank+herbert",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_690575-MLA112164459644_062026-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=duna+frank+herbert"
+  },
+  {
+    id: "fundacao",
+    titulo: "Fundação",
+    autor: "Isaac Asimov",
+    prateleira: "ficcao",
+    motivo: "Uma das sagas mais famosas de ficção científica: matemáticos preveem o colapso de um império galáctico e tentam salvar o conhecimento da humanidade.",
+    cor: "#2a1f3a",
+    cor2: "#140d1d",
+    amazon: "https://www.amazon.com.br/s?k=fundacao+isaac+asimov",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_729762-MLA116009216346_092026-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=fundacao+isaac+asimov"
+  },
+  {
+    id: "o-hobbit",
+    titulo: "O Hobbit",
+    autor: "J.R.R. Tolkien",
+    prateleira: "ficcao",
+    motivo: "Fantasia clássica: um hobbit confortável sai de casa em uma aventura com dragões, anões e um anel que muda tudo.",
+    cor: "#4a3b22",
+    cor2: "#1e170c",
+    amazon: "https://www.amazon.com.br/s?k=o+hobbit+j+r+r+tolkien",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_750978-MLA112269854562_062026-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=o+hobbit+tolkien"
+  },
+  {
+    id: "sociedade-do-anel",
+    titulo: "A Sociedade do Anel",
+    autor: "J.R.R. Tolkien",
+    prateleira: "ficcao",
+    motivo: "Primeiro volume de O Senhor dos Anéis. A jornada começa na Comarca e segue rumo à Montanha da Perdição.",
+    cor: "#2f4a2f",
+    cor2: "#122a12",
+    amazon: "https://www.amazon.com.br/s?k=a+sociedade+do+anel+tolkien",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_894998-MLA113307863247_062026-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=a+sociedade+do+anel+tolkien"
+  },
+  {
+    id: "cem-anos-de-solidao",
+    titulo: "Cem Anos de Solidão",
+    autor: "Gabriel García Márquez",
+    prateleira: "ficcao",
+    motivo: "Realismo fantástico: a família Buendía ao longo de sete gerações na fictícia Macondo. Livro essencial da literatura latino-americana.",
+    cor: "#4a1a2a",
+    cor2: "#1e0b15",
+    amazon: "https://www.amazon.com.br/s?k=cem+anos+de+solidao+gabriel+garcia+marquez",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_854376-MLA112165455934_062026-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=cem+anos+de+solidao+marquez"
+  },
+  {
+    id: "orgulho-e-preconceito",
+    titulo: "Orgulho e Preconceito",
+    autor: "Jane Austen",
+    prateleira: "ficcao",
+    motivo: "Romance clássico sobre Elizabeth Bennet e Sr. Darcy, entre orgulhos, preconceitos e expectativas da sociedade do século XIX.",
+    cor: "#7a4a2a",
+    cor2: "#2e1a0f",
+    amazon: "https://www.amazon.com.br/s?k=orgulho+e+preconceito+jane+austen",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_980177-MLB52195098297_102022-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=orgulho+e+preconceito+jane+austen"
+  },
+  {
+    id: "meridiano-de-sangue",
+    titulo: "O Meridiano de Sangue",
+    autor: "Cormac McCarthy",
+    prateleira: "ficcao",
+    motivo: "Oeste violento e brutal sobre a fronteira dos EUA e México no século XIX. Um dos livros mais marcantes de Cormac McCarthy.",
+    cor: "#2a1a1a",
+    cor2: "#0d0a0a",
+    amazon: "https://www.amazon.com.br/s?k=o+meridiano+de+sangue+cormac+mccarthy",
+    capa: "https://http2.mlstatic.com/D_NQ_NP_980177-MLB52195098297_102022-P.webp",
+    ml: "https://www.mercadolivre.com.br/busca?q=o+meridiano+de+sangue+cormac+mccarthy"
   }
 ];
