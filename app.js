@@ -13,7 +13,7 @@
   function coverHTML(livro) {
     return (
       '<div class="cover" style="--c1:' + livro.cor + ";--c2:" + livro.cor2 + '">' +
-        '<span class="cover-kicker">Página Virada</span>' +
+        '<span class="cover-kicker">Histórias de Papel</span>' +
         '<span class="cover-title">' + livro.titulo + "</span>" +
         '<span class="cover-author">' + livro.autor + "</span>" +
         '<span class="cover-rule"></span>' +

@@ -11,7 +11,7 @@
    ============================================================ */
 
 const AMAZON_TAG = ""; // ex: "seunome-20"
-const INSTAGRAM = "";  // ex: "pagina.virada"
+const INSTAGRAM = "historiasdepapel";  // @historiasdepapel
 
 const PRATELEIRAS = [
   { id: "dinheiro", nome: "Dinheiro" },
