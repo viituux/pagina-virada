@@ -488,3 +488,19 @@ h1, h2, h3, .cover-title, .mini strong {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- capa real (foto do livro) ---------- */
+.cover-photo {
+  padding: 0;
+  background: #0d1c17;
+}
+.cover-photo::before,
+.cover-photo::after {
+  content: none;
+}
+.cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

@@ -11,6 +11,13 @@
   }
 
   function coverHTML(livro) {
+    if (livro.capa) {
+      return (
+        '<div class="cover cover-photo">' +
+          '<img class="cover-img" src="' + livro.capa + '" alt="Capa do livro ' + livro.titulo + '" loading="lazy">' +
+        "</div>"
+      );
+    }
     return (
       '<div class="cover" style="--c1:' + livro.cor + ";--c2:" + livro.cor2 + '">' +
         '<span class="cover-kicker">Histórias de Papel</span>' +
