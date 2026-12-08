@@ -73,7 +73,24 @@
     pending.hidden = true;
   }
 
+  // O aviso da Amazon só aparece quando o tag estiver configurado
+  // (antes do cadastro aprovado, afirmar participação seria mentira).
+  function setupDisclosure() {
+    var fine = document.getElementById("fine");
+    if (!fine) return;
+    var partes = [];
+    if (AMAZON_TAG) {
+      partes.push("Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas.");
+    }
+    if (typeof ML_AFILIADO !== "undefined" && ML_AFILIADO) {
+      partes.push("Este site participa do Programa de Afiliados e Criadores do Mercado Livre.");
+    }
+    if (!partes.length) return;
+    fine.textContent = partes.join(" ") + " O preço e a disponibilidade são sempre os da loja no momento da compra.";
+  }
+
   buildFilters();
   render("todos");
   setupInstagram();
+  setupDisclosure();
 })();

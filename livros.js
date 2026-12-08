@@ -10,7 +10,8 @@
    3) Coloque o @ do Instagram em INSTAGRAM.
    ============================================================ */
 
-const AMAZON_TAG = ""; // ex: "seunome-20"
+const AMAZON_TAG = ""; // ex: "historiasdepapel-20"
+const ML_AFILIADO = false; // true só depois da aprovação no Mercado Livre
 const INSTAGRAM = "historiasdepapel";  // @historiasdepapel
 
 const PRATELEIRAS = [
