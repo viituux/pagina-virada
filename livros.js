@@ -1,0 +1,156 @@
+/* ============================================================
+   PÁGINA VIRADA — configuração rápida
+   ------------------------------------------------------------
+   1) Cole aqui o seu tag de associado da Amazon (ex: "seunome-20").
+      Enquanto estiver vazio, os botões levam para a busca da Amazon
+      sem comissão — o site funciona, só não rende.
+   2) Para o Mercado Livre, gere o link de cada livro no painel de
+      afiliados e cole no campo "ml" do livro. O link de busca abaixo
+      é só um reserva.
+   3) Coloque o @ do Instagram em INSTAGRAM.
+   ============================================================ */
+
+const AMAZON_TAG = ""; // ex: "seunome-20"
+const INSTAGRAM = "";  // ex: "pagina.virada"
+
+const PRATELEIRAS = [
+  { id: "dinheiro", nome: "Dinheiro" },
+  { id: "mente", nome: "Mente e hábitos" },
+  { id: "criar", nome: "Criar e vender" },
+  { id: "ficcao", nome: "Ficção" }
+];
+
+const LIVROS = [
+  {
+    id: "psicologia-financeira",
+    titulo: "A Psicologia Financeira",
+    autor: "Morgan Housel",
+    prateleira: "dinheiro",
+    motivo: "Não ensina a investir. Ensina por que a gente faz besteira com dinheiro mesmo sabendo o que é certo.",
+    cor: "#1e3b32",
+    cor2: "#0d1c17",
+    amazon: "https://www.amazon.com.br/s?k=a+psicologia+financeira+morgan+housel",
+    ml: "https://lista.mercadolivre.com.br/a-psicologia-financeira-morgan-housel"
+  },
+  {
+    id: "do-mil-ao-milhao",
+    titulo: "Do Mil ao Milhão",
+    autor: "Thiago Nigro",
+    prateleira: "dinheiro",
+    motivo: "O caminho em português e sem enrolação: ganhar, guardar e investir. Bom primeiro livro de finanças.",
+    cor: "#2c3a52",
+    cor2: "#131a26",
+    amazon: "https://www.amazon.com.br/s?k=do+mil+ao+milhao+thiago+nigro",
+    ml: "https://lista.mercadolivre.com.br/do-mil-ao-milhao-thiago-nigro"
+  },
+  {
+    id: "homem-mais-rico",
+    titulo: "O Homem Mais Rico da Babilônia",
+    autor: "George S. Clason",
+    prateleira: "dinheiro",
+    motivo: "Curto, quase infantil de tão simples, e ainda assim o melhor resumo de como não passar aperto. Dá para ler numa tarde.",
+    cor: "#6b4a24",
+    cor2: "#2b1d0d",
+    amazon: "https://www.amazon.com.br/s?k=o+homem+mais+rico+da+babilonia",
+    ml: "https://lista.mercadolivre.com.br/o-homem-mais-rico-da-babilonia"
+  },
+  {
+    id: "habitos-atomicos",
+    titulo: "Hábitos Atômicos",
+    autor: "James Clear",
+    prateleira: "mente",
+    motivo: "Se você só for ler um livro de hábito na vida, leia este. Prático, curto e sem promessa de milagre.",
+    cor: "#3d4f2a",
+    cor2: "#1b2312",
+    amazon: "https://www.amazon.com.br/s?k=habitos+atomicos+james+clear",
+    ml: "https://lista.mercadolivre.com.br/habitos-atomicos"
+  },
+  {
+    id: "mindset",
+    titulo: "Mindset",
+    autor: "Carol S. Dweck",
+    prateleira: "mente",
+    motivo: "Explica por que gente que aceita errar aprende mais rápido. Salvou mais gente de travar do que qualquer curso de motivação.",
+    cor: "#5a2f3c",
+    cor2: "#24121a",
+    amazon: "https://www.amazon.com.br/s?k=mindset+carol+dweck",
+    ml: "https://lista.mercadolivre.com.br/mindset-carol-dweck"
+  },
+  {
+    id: "poder-do-habito",
+    titulo: "O Poder do Hábito",
+    autor: "Charles Duhigg",
+    prateleira: "mente",
+    motivo: "A parte de histórias é longa, mas o miolo (deixa, rotina, recompensa) muda como você vê os próprios automatismos.",
+    cor: "#3a2f4f",
+    cor2: "#171223",
+    amazon: "https://www.amazon.com.br/s?k=o+poder+do+habito+charles+duhigg",
+    ml: "https://lista.mercadolivre.com.br/o-poder-do-habito"
+  },
+  {
+    id: "roube-como-artista",
+    titulo: "Roube como um Artista",
+    autor: "Austin Kleon",
+    prateleira: "criar",
+    motivo: "Para quem trava achando que precisa ser original. É fino, tem desenho e resolve o bloqueio em uma sentada.",
+    cor: "#a33a24",
+    cor2: "#3f150c",
+    amazon: "https://www.amazon.com.br/s?k=roube+como+um+artista+austin+kleon",
+    ml: "https://lista.mercadolivre.com.br/roube-como-um-artista"
+  },
+  {
+    id: "mostre-seu-trabalho",
+    titulo: "Mostre seu Trabalho",
+    autor: "Austin Kleon",
+    prateleira: "criar",
+    motivo: "O irmão do outro: como publicar o processo sem virar autopromoção chata. Base de tudo que dá certo no Instagram.",
+    cor: "#1f4a5c",
+    cor2: "#0b1f27",
+    amazon: "https://www.amazon.com.br/s?k=mostre+seu+trabalho+austin+kleon",
+    ml: "https://lista.mercadolivre.com.br/mostre-seu-trabalho-austin-kleon"
+  },
+  {
+    id: "isso-e-marketing",
+    titulo: "Isso é Marketing",
+    autor: "Seth Godin",
+    prateleira: "criar",
+    motivo: "Marketing não é empurrar, é escolher para quem você serve. Muda a conversa antes de você gravar o primeiro vídeo.",
+    cor: "#7a5b1b",
+    cor2: "#2e2208",
+    amazon: "https://www.amazon.com.br/s?k=isso+e+marketing+seth+godin",
+    ml: "https://lista.mercadolivre.com.br/isso-e-marketing-seth-godin"
+  },
+  {
+    id: "pequeno-principe",
+    titulo: "O Pequeno Príncipe",
+    autor: "Antoine de Saint-Exupéry",
+    prateleira: "ficcao",
+    motivo: "Leia em uma hora e entenda por que adulto relê. Se você não chora, releia daqui a dez anos.",
+    cor: "#2f5a8a",
+    cor2: "#122840",
+    amazon: "https://www.amazon.com.br/s?k=o+pequeno+principe",
+    ml: "https://lista.mercadolivre.com.br/o-pequeno-principe"
+  },
+  {
+    id: "revolucao-dos-bichos",
+    titulo: "A Revolução dos Bichos",
+    autor: "George Orwell",
+    prateleira: "ficcao",
+    motivo: "Uma fazenda, umas regras que vão mudando e o melhor retrato de poder já escrito em menos de 150 páginas.",
+    cor: "#5c1f1f",
+    cor2: "#240b0b",
+    amazon: "https://www.amazon.com.br/s?k=a+revolucao+dos+bichos+orwell",
+    ml: "https://lista.mercadolivre.com.br/a-revolucao-dos-bichos"
+  },
+  {
+    id: "torto-arado",
+    titulo: "Torto Arado",
+    autor: "Itamar Vieira Junior",
+    prateleira: "ficcao",
+    motivo: "Literatura brasileira viva, com terra, fé e duas irmãs. Se você acha que clássico é chato, comece por aqui.",
+    cor: "#4a3b22",
+    cor2: "#1e170c",
+    amazon: "https://www.amazon.com.br/s?k=torto+arado+itamar+vieira+junior",
+    ml: "https://lista.mercadolivre.com.br/torto-arado"
+  }
+];
