@@ -11,8 +11,8 @@
    ============================================================ */
 
 const AMAZON_TAG = ""; // ex: "historiasdepapel-20"
-const ML_AFILIADO = false; // true só depois da aprovação no Mercado Livre
-const INSTAGRAM = "historiasdepapel";  // @historiasdepapel
+const ML_AFILIADO = true; // true só depois da aprovação no Mercado Livre
+const INSTAGRAM = "historias_depapel_";  // @historias_depapel_
 
 const PRATELEIRAS = [
   { id: "dinheiro", nome: "Dinheiro" },
@@ -31,7 +31,7 @@ const LIVROS = [
     cor: "#1e3b32",
     cor2: "#0d1c17",
     amazon: "https://www.amazon.com.br/s?k=a+psicologia+financeira+morgan+housel",
-    ml: "https://lista.mercadolivre.com.br/a-psicologia-financeira-morgan-housel"
+    ml: "https://meli.la/2gd6imS"
   },
   {
     id: "do-mil-ao-milhao",
@@ -42,7 +42,7 @@ const LIVROS = [
     cor: "#2c3a52",
     cor2: "#131a26",
     amazon: "https://www.amazon.com.br/s?k=do+mil+ao+milhao+thiago+nigro",
-    ml: "https://lista.mercadolivre.com.br/do-mil-ao-milhao-thiago-nigro"
+    ml: "https://meli.la/1XGni8N"
   },
   {
     id: "homem-mais-rico",
@@ -53,7 +53,7 @@ const LIVROS = [
     cor: "#6b4a24",
     cor2: "#2b1d0d",
     amazon: "https://www.amazon.com.br/s?k=o+homem+mais+rico+da+babilonia",
-    ml: "https://lista.mercadolivre.com.br/o-homem-mais-rico-da-babilonia"
+    ml: "https://meli.la/2GFi7PB"
   },
   {
     id: "habitos-atomicos",
@@ -64,7 +64,7 @@ const LIVROS = [
     cor: "#3d4f2a",
     cor2: "#1b2312",
     amazon: "https://www.amazon.com.br/s?k=habitos+atomicos+james+clear",
-    ml: "https://lista.mercadolivre.com.br/habitos-atomicos"
+    ml: "https://meli.la/1KNMUX3"
   },
   {
     id: "mindset",
@@ -75,7 +75,7 @@ const LIVROS = [
     cor: "#5a2f3c",
     cor2: "#24121a",
     amazon: "https://www.amazon.com.br/s?k=mindset+carol+dweck",
-    ml: "https://lista.mercadolivre.com.br/mindset-carol-dweck"
+    ml: "https://meli.la/2BVThHw"
   },
   {
     id: "poder-do-habito",
@@ -86,7 +86,7 @@ const LIVROS = [
     cor: "#3a2f4f",
     cor2: "#171223",
     amazon: "https://www.amazon.com.br/s?k=o+poder+do+habito+charles+duhigg",
-    ml: "https://lista.mercadolivre.com.br/o-poder-do-habito"
+    ml: "https://meli.la/1sCETUN"
   },
   {
     id: "roube-como-artista",
@@ -97,7 +97,7 @@ const LIVROS = [
     cor: "#a33a24",
     cor2: "#3f150c",
     amazon: "https://www.amazon.com.br/s?k=roube+como+um+artista+austin+kleon",
-    ml: "https://lista.mercadolivre.com.br/roube-como-um-artista"
+    ml: "https://meli.la/27s5AVz"
   },
   {
     id: "mostre-seu-trabalho",
@@ -108,7 +108,7 @@ const LIVROS = [
     cor: "#1f4a5c",
     cor2: "#0b1f27",
     amazon: "https://www.amazon.com.br/s?k=mostre+seu+trabalho+austin+kleon",
-    ml: "https://lista.mercadolivre.com.br/mostre-seu-trabalho-austin-kleon"
+    ml: "https://meli.la/1oyVDUd"
   },
   {
     id: "isso-e-marketing",
@@ -119,7 +119,7 @@ const LIVROS = [
     cor: "#7a5b1b",
     cor2: "#2e2208",
     amazon: "https://www.amazon.com.br/s?k=isso+e+marketing+seth+godin",
-    ml: "https://lista.mercadolivre.com.br/isso-e-marketing-seth-godin"
+    ml: "https://meli.la/2rPjkrU"
   },
   {
     id: "pequeno-principe",
@@ -130,7 +130,7 @@ const LIVROS = [
     cor: "#2f5a8a",
     cor2: "#122840",
     amazon: "https://www.amazon.com.br/s?k=o+pequeno+principe",
-    ml: "https://lista.mercadolivre.com.br/o-pequeno-principe"
+    ml: "https://meli.la/2LP7XdA"
   },
   {
     id: "revolucao-dos-bichos",
@@ -141,7 +141,7 @@ const LIVROS = [
     cor: "#5c1f1f",
     cor2: "#240b0b",
     amazon: "https://www.amazon.com.br/s?k=a+revolucao+dos+bichos+orwell",
-    ml: "https://lista.mercadolivre.com.br/a-revolucao-dos-bichos"
+    ml: "https://meli.la/2h62HSg"
   },
   {
     id: "torto-arado",
@@ -152,6 +152,17 @@ const LIVROS = [
     cor: "#4a3b22",
     cor2: "#1e170c",
     amazon: "https://www.amazon.com.br/s?k=torto+arado+itamar+vieira+junior",
-    ml: "https://lista.mercadolivre.com.br/torto-arado"
+    ml: "https://meli.la/1decXnf"
+  },
+  {
+    id: "problema-dos-tres-corpos",
+    titulo: "O Problema dos Três Corpos",
+    autor: "Cixin Liu",
+    prateleira: "ficcao",
+    motivo: "Primeiro livro da trilogia que inspirou a série da Netflix. Ficção científica pesada, com física, alienígenas e a história da China na Revolução Cultural.",
+    cor: "#1e3b32",
+    cor2: "#0d1c17",
+    amazon: "https://www.amazon.com.br/s?k=o+problema+dos+3+corpos+cixin+liu",
+    ml: "https://meli.la/2Stnqx5"
   }
 ];
